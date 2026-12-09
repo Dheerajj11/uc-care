@@ -1,0 +1,1 @@
+export default {fetch(request){return Response.json({ok:true,application:'UC Care',aiConfigured:Boolean(process.env.GEMINI_API_KEY&&process.env.GEMINI_MODEL),mode:'independent-simulated-prototype'},{headers:{'cache-control':'no-store'}})}};
